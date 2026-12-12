@@ -1,4 +1,4 @@
-package sneakyrob;
+package BrickBreaker;
 
 import java.awt.BasicStroke;
 import java.awt.Color;

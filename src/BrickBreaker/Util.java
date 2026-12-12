@@ -1,4 +1,4 @@
-package sneakyrob;
+package BrickBreaker;
 
 import java.awt.FontMetrics;
 import java.awt.Graphics2D;

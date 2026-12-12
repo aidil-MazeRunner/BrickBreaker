@@ -1,4 +1,4 @@
-package sneakyrob;
+package BrickBreaker;
 
 // Pola semua level. Setiap huruf = satu balok (10 kolom per baris):
 //   .  kosong

@@ -1,6 +1,6 @@
-package sneakyrob;
+package BrickBreaker;
 
-import static sneakyrob.Konstanta.*;
+import static BrickBreaker.Konstanta.*;
 
 import java.awt.BasicStroke;
 import java.awt.Color;

@@ -1,6 +1,6 @@
-package sneakyrob;
+package BrickBreaker;
 
-import static sneakyrob.Konstanta.*;
+import static BrickBreaker.Konstanta.*;
 
 import java.awt.BasicStroke;
 import java.awt.Color;
@@ -31,7 +31,7 @@ import javax.swing.Timer;
 // tanpa gambar atau pustaka tambahan. Fitur: menu awal, 5 level, balok keras (2 kali kena),
 // balok power-up (kapsul x2 dan x3 melipatgandakan jumlah bola), skor, rekor, dan nyawa.
 //
-// File yang dipakai (semua di package sneakyrob):
+// File yang dipakai (semua di package BrickBreaker):
 //   BrickBreaker.java  alur game, gerak bola, input, gambar layar permainan (file ini)
 //   MenuAwal.java      tampilan awal dan layar bantuan
 //   Balok.java         satu balok (biasa, keras, emas, ungu)
